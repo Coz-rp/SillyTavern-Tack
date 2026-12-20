@@ -4,6 +4,7 @@
 // The sheet is what is true in the scene right now. After each reply the model is asked only for the lines that
 // changed, each with a few words quoted from the story as proof. Code checks the quote, applies the change, and
 // keeps order. A line with no proof is dropped: a wrong line would mislead every reply after it.
+import { matchOne, sameName } from './names.js';
 
 export const SCENE_FIELDS = ['place', 'time', 'here'];
 export const BASIC_FIELDS = ['where', 'wears', 'holds', 'doing'];
@@ -148,9 +149,9 @@ function resolveName(sheet, who, user) {
     const names = [...Object.keys(sheet.people || {}), ...(sheet.here || []), user].filter(Boolean);
     const exact = names.find(n => n.toLowerCase() === who.toLowerCase());
     if (exact) return exact;
-    // "Mara" for "Mara Voss", or the other way round
-    const partial = names.find(n => n.toLowerCase().split(' ')[0] === who.toLowerCase().split(' ')[0]);
-    return partial || who;
+    // "Mara" for "Mara Voss", or the other way round, but never "Captain Jones" for "Captain Smith", and never a guess
+    // between two people who could both be meant
+    return matchOne(names, who) || who;
 }
 
 /**
@@ -291,13 +292,12 @@ export function usedAsName(name, text) {
 /** A check for names: known people (card characters, the player) always pass; anyone else must be a name in the story. */
 export function castCheck(cast = [], story = '') {
     const known = cast.filter(Boolean).map(n => String(n).toLowerCase().trim());
-    const firsts = new Set(known.map(n => n.split(/\s+/)[0]));
     const seen = new Map();
     return (name) => {
         const n = String(name || '').trim();
         const l = n.toLowerCase();
         if (!n) return false;
-        if (known.includes(l) || firsts.has(l.split(/\s+/)[0])) return true;
+        if (known.includes(l) || known.some(k => sameName(k, n))) return true;
         if (!seen.has(l)) seen.set(l, usedAsName(n, story));
         return seen.get(l);
     };

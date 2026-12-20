@@ -12,6 +12,7 @@
 // chapter's dozen facts. And when another memory tool already keeps the chat's memory, McQueen steps back.
 
 import { GBNF_NAME } from './symboli.js';
+import { mentions } from './names.js';
 
 export const CHARS_PER_TOKEN = 3.4;                 // a little pessimistic, so the marks are hit early rather than late
 export const tokensOf = (text) => Math.ceil(String(text || '').length / CHARS_PER_TOKEN);
@@ -332,7 +333,6 @@ export function parseNotes(text) {
  * Returns { notes, dropped }.
  */
 export function checkNotes(notes, blockText, { user, known = [] } = {}) {
-    const text = norm(blockText);
     const dropped = [];
     const seen = known.map(norm);             // facts earlier chapters already hold
     const facts = [];
@@ -340,7 +340,7 @@ export function checkNotes(notes, blockText, { user, known = [] } = {}) {
         const body = clip(f.text, LIMITS.fact);
         if (body.length < 8) { dropped.push({ ...f, why: 'too short' }); continue; }
         if (looped(body)) { dropped.push({ ...f, why: 'looped' }); continue; }
-        const strangers = f.who.filter(n => norm(n) !== norm(user) && !text.includes(norm(n).split(' ')[0]));
+        const strangers = f.who.filter(n => norm(n) !== norm(user) && !mentions(n, blockText));
         if (strangers.length) { dropped.push({ ...f, why: `${strangers[0]} is not in this part` }); continue; }
         if (seen.some(s => similar(s, norm(body)))) { dropped.push({ ...f, why: 'said twice' }); continue; }
         seen.push(norm(body));
@@ -459,11 +459,10 @@ export function chapterNames(c, { user } = {}) {
  * this turn only, so calling one back never makes the backend reread the chat.
  */
 export function recall(mem, back, recentText, { max = 2, cap = 500, user, count = tokensOf } = {}) {
-    const text = norm(recentText);
     const hits = [];
     for (const c of mem.chapters || []) {
         if (!back.includes(c.id)) continue;
-        const score = chapterNames(c, { user }).filter(n => new RegExp(`\\b${norm(n).split(' ')[0]}\\b`).test(text)).length;
+        const score = chapterNames(c, { user }).filter(n => mentions(n, recentText)).length;
         if (score) hits.push({ c, score });
     }
     hits.sort((a, b) => b.score - a.score || b.c.id - a.c.id);

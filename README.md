@@ -1,6 +1,6 @@
 # Tack
 
-A SillyTavern extension for roleplay, built for local models and just as happy on cloud ones. It's the companion to the Outrider presets, but it works with any preset, and the presets work without it. Version 0.5.0.
+A SillyTavern extension for roleplay, built for local models and just as happy on cloud ones. It's the companion to the Outrider presets, but it works with any preset, and the presets work without it. Version 0.5.1.
 
 It has one switch. With it on, these parts work in the background, and the panel says in one line what each did last time. The (?) next to a part explains it in plain words.
 

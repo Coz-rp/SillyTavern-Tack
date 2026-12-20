@@ -309,5 +309,18 @@ await test('the chat gets its colors key only when a line is colored, and never 
     assert.equal(pages.get(c.chat.length - 1).querySelector('q').style.color, PALETTE.dark[1]);
 });
 
+await test('someone Scene adds after the reply showed gets their lines colored then (Reddit: lines left uncolored, or all one color)', async () => {
+    await chat();
+    const said = await shown('*Nadia slams the door.* "Out."\n\n*Mara laughs.* "Make me."',
+        '<p><em>Nadia slams the door.</em> <q>"Out."</q></p>\n<p><em>Mara laughs.</em> <q>"Make me."</q></p>');
+    assert.deepEqual(said, [null, 'Mara'], 'Nadia is no one yet');
+    colors.onCast();
+    assert.deepEqual(painted(c.chat.length - 1), [null, 'Mara'], 'nothing changed: nothing painted again');
+    c.characters.push({ name: 'Nadia', avatar: 'nadia.png', description: '' });
+    c.groups[0].members.push('nadia.png');
+    colors.onCast();
+    assert.deepEqual(painted(c.chat.length - 1), ['Nadia', 'Mara']);
+});
+
 console.log(`${n} tests passed`);
 process.exit(0);

@@ -239,6 +239,7 @@ function maybeCut(index) {
     const chat0 = chatKey();
     queue.add({
         name: 'mcqueen',
+        first: true,
         onDrop: (why) => { if (chatKey() === chat0) say(pausedLine('chapter', why)); },
         run: async (signal) => {
             const done = [];

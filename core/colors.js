@@ -4,6 +4,7 @@
 // ("..." Mara says), an action right before it (*Ruth taps the map.* "Basement."), or an earlier line in the same paragraph.
 // A line that names no one stays in the theme's quote color: a wrong color would be worse than none. No prompt text, no
 // model call, and nothing runs while a reply streams in.
+import { isTitle } from './names.js';
 
 // Readable on dark themes and on light ones (the second list).
 export const PALETTE = {
@@ -51,18 +52,28 @@ export function splitText(text) {
  */
 export function namesFor({ cast = [], user = '', char = '' }) {
     const known = new Map();
+    const short = new Map();                 // a short form -> the people it could mean
     const add = (n, as = n) => {
         n = String(n || '').trim();
         if (!n) return;
         known.set(n, as);
-        // "the Warden" is found as "Warden"; "Ruth Calloway" is found as "Ruth" too
+        // "the Warden" is found as "Warden"
         const bare = n.replace(/^(?:the|a|an)\s+/i, '');
         if (bare !== n) known.set(bare, as);
-        const first = bare.split(/\s+/)[0];
-        if (first.length > 1 && first !== bare && !known.has(first)) known.set(first, as);
+        // "Ruth Calloway" is found as "Ruth" too, and "Captain Smith" as "Smith"; "Captain" alone only if one person has it
+        const words = bare.split(/\s+/);
+        if (words.length < 2) return;
+        const real = words.find(w => !isTitle(w));
+        for (const w of new Set([real, isTitle(words[0]) ? words[0] : null])) {
+            if (!w || w.length < 2 || w === bare) continue;
+            if (!short.has(w)) short.set(w, new Set());
+            short.get(w).add(as);
+        }
     };
     for (const n of cast) add(n);
     if (char) add(char);
+    // a short form two people share names neither of them: "Captain" with two captains, "Mara" with two Maras
+    for (const [w, who] of short) if (who.size === 1 && !known.has(w)) known.set(w, [...who][0]);
     const words = [...known.keys()].sort((a, b) => b.length - a.length).map(escRe);
     // a name, or a name with 's: "Benny's eyes go wide" is Benny acting
     const re = words.length ? new RegExp(`(?<![A-Za-z'’])(${words.join('|')})(?=['’]s\\b|[^A-Za-z'’]|$)`, 'g') : null;

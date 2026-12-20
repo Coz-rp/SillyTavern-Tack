@@ -22,7 +22,7 @@ import * as options from './pieces/options.js';
 import * as cozzene from './pieces/cozzene.js';
 
 const PIECES = [options, symboli, mcqueen, golshi, colors, suzuka];
-const VERSION = '0.5.0';
+const VERSION = '0.5.1';
 
 // One hook for everything that changes what is sent. Memory goes first, so the scene markers go into what is left.
 globalThis.tackIntercept = async function (chat) {
@@ -207,7 +207,7 @@ jQuery(() => {
     c.eventSource.on(ev.MESSAGE_RECEIVED, () => { if (active()) measure(); });
     for (const piece of PIECES) {
         const row = ROWS.find(r => r.id === piece.id);
-        try { piece.start(() => { renderRow(row); if (piece === suzuka) renderRow(ROWS.at(-1)); }); } catch (e) { console.error(`[Tack] ${piece.role} did not start`, e); }
+        try { piece.start(() => { renderRow(row); if (piece === suzuka) renderRow(ROWS.at(-1)); if (piece === symboli) step('coloring new people', () => colors.onCast()); }); } catch (e) { console.error(`[Tack] ${piece.role} did not start`, e); }
     }
     for (const n of ['MAIN_API_CHANGED', 'ONLINE_STATUS_CHANGED', 'CHAT_CHANGED']) if (ev[n]) c.eventSource.on(ev[n], () => setTimeout(renderAll, 150));
     renderAll();

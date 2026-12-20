@@ -106,6 +106,7 @@ function paint(mesId) {
         return;
     }
     const people = cast();
+    if (mesId === c.chat.length - 1) paintedWith = people.join('|');
     const names = namesFor({ cast: people, user: c.name1, char: c.groupId ? '' : c.name2 });
     const genders = gendersFor(names, [...people, c.groupId ? '' : c.name2]);
     const one = !c.groupId && c.name2 && !/^(the|a)\s|\b(crew|gang|party|family|club|team|squad|house|academy|school|world|narrator|game|rpg|simulator|scenario)\b/i.test(c.name2);
@@ -140,6 +141,19 @@ function paintAll() {
 }
 
 const later = (fn) => setTimeout(fn, 60);
+
+// The cast the newest reply was painted with. A reply is painted as soon as it shows, before Scene's update adds anyone
+// it brought in, so that person's lines were left uncolored or given to whoever "she" was then.
+let paintedWith = '';
+/** Scene's sheet changed: when its cast did, the newest messages are painted again with the people it knows now. */
+export function onCast() {
+    if (!active() || isOff()) return;
+    const key = cast().join('|');
+    if (key === paintedWith) return;
+    paintedWith = key;
+    const chat = ctx().chat || [];
+    for (let id = Math.max(0, chat.length - 3); id < chat.length; id++) paint(id);
+}
 
 export function line() {
     if (isOff()) return { text: 'Off. Lines keep your theme\'s quote color.', tone: 'quiet', action: { act: 'colors-on', label: 'Turn on' } };

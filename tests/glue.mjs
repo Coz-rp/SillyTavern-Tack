@@ -192,6 +192,20 @@ await test('M2: a slash command that ends the generation neither drops nor freez
     assert.ok(ran);
 });
 
+await test('a chapter that is due goes ahead of the scene update from the same reply (Reddit: no chapter was ever saved)', async () => {
+    TC();
+    await st.newChat(PAIRS);
+    await st.settle(200);
+    // after a reply, Scene's listener queues its update before Memory's queues the chapter. If the update went first,
+    // a player who answers before both are done would cancel the chapter every time, and none would ever be saved
+    const order = [];
+    queue.add({ name: 'symboli', run: async () => { order.push('scene'); } });
+    queue.add({ name: 'mcqueen', first: true, run: async () => { order.push('chapter'); } });
+    queue.add({ name: 'other', run: async () => { order.push('other'); } });
+    await st.settle(80);
+    assert.deepEqual(order, ['chapter', 'scene', 'other']);
+});
+
 await test('L5: a dropped job hears why: the player, a chat change, Stop, Tack off, or a newer job', async () => {
     TC();
     await st.newChat(PAIRS);
