@@ -1,0 +1,13 @@
+{
+    "display_name": "Tack",
+    "loading_order": 59,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "generate_interceptor": "tackIntercept",
+    "author": "Coz RP",
+    "version": "0.5.0",
+    "homePage": "https://coz-rp.github.io/#tack",
+    "auto_update": false
+}

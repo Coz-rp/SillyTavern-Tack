@@ -1,0 +1,174 @@
+/* Tack's panel. One drawer, one switch, a line for each part. Colors follow the SillyTavern theme, with
+   Tack's green for "fine" and coral for "look at this". */
+#tack {
+    --tack-ok: #6dbf8b;
+    --tack-bad: #e07a5f;
+    --tack-warn: #e0b15f;
+    --tack-line: color-mix(in srgb, var(--SmartThemeBodyColor) 16%, transparent);
+    --tack-soft: color-mix(in srgb, var(--SmartThemeBodyColor) 6%, transparent);
+    /* Tack's own face for its name, headings, and Cozzene's bubble: Fredoka SemiBold, carried in fonts/ (OFL) */
+    --tack-face: 'Tack Fredoka', 'Fredoka', ui-rounded, var(--mainFontFamily, sans-serif);
+}
+#tack .tack-title, #tack .tack-part-name, #tack .tack-uma, #tack .tack-label, #tack .tack-opt-name, #tack .tack-person {
+    font-family: var(--tack-face); font-weight: 600; font-synthesis: none;
+}
+#tack .tack-title { font-size: 1.05em; letter-spacing: 0.01em; }
+#tack .tack-mark { color: var(--tack-ok); margin-right: 4px; }
+#tack.is-off .tack-mark { color: inherit; opacity: 0.5; }
+
+/* the switch, in the drawer's header */
+#tack .tack-switch { position: relative; flex: 0 0 auto; width: 32px; height: 18px; margin: 0; cursor: pointer; }
+#tack .tack-switch input { position: absolute; opacity: 0; width: 0; height: 0; }
+#tack .tack-switch span { position: absolute; inset: 0; border-radius: 9px; background: var(--tack-line); transition: background 0.15s; }
+#tack .tack-switch span::after { content: ''; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: var(--SmartThemeBodyColor); transition: transform 0.15s; }
+#tack .tack-switch input:checked + span { background: var(--tack-ok); }
+#tack .tack-switch input:checked + span::after { transform: translateX(14px); background: #fff; }
+#tack .tack-switch input:focus-visible + span { outline: 2px solid var(--SmartThemeQuoteColor); outline-offset: 2px; }
+#tack .tack-master { margin-left: auto; margin-right: 8px; }
+
+#tack .tack-intro { font-size: 0.85em; opacity: 0.7; line-height: 1.4; margin: 0 0 6px; }
+#tack .tack-intro:empty { display: none; }
+/* no single word left alone on a last line */
+#tack .tack-intro, #tack .tack-status-text, #tack .tack-helptext p, #tack .tack-note, #tack .tack-quiet, #tack .tack-tip, #tack .tack-opt-help, #tack .tack-opt-wait { text-wrap: pretty; }
+#tack .tack-parts { display: flex; flex-direction: column; gap: 6px; }
+#tack .tack-foot { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 6px; font-size: 0.75em; }
+#tack .tack-foot .tack-link { opacity: 0.45; }
+#tack .tack-foot .tack-link:hover { opacity: 0.9; }
+#tack .tack-version { opacity: 0.45; margin-left: auto; }
+
+/* Cozzene, the Outrider mascot (pieces/cozzene.js): at the top of the drawer, with a bubble saying what just happened */
+@font-face { font-family: 'Tack Fredoka'; font-style: normal; font-weight: 600; font-display: swap; src: url('./fonts/Fredoka-SemiBold-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+#tack .tack-hello { display: flex; align-items: flex-start; gap: 8px; margin: 0 0 4px; min-height: 104px; }
+#tack .tack-hello.no-cozzene { display: none; }
+#tack .tack-cozzene { flex: 0 0 auto; height: 104px; width: 104px; margin-left: -6px; user-select: none; -webkit-user-drag: none; }
+/* her bubble: a deep, see-through Outrider green, in Fredoka SemiBold (fonts/, SIL Open Font License), from her face */
+#tack .tack-bubble {
+    --tack-bubble: rgba(46, 140, 88, 0.34);
+    position: relative; align-self: flex-start; margin-top: 22px; flex: 0 1 auto; min-width: 0; width: max-content; max-width: 100%;
+    padding: 6px 13px 7px; border-radius: 18px; background: var(--tack-bubble);
+    box-shadow: inset 0 0 0 1px rgba(143, 232, 173, 0.2);
+    font-family: var(--tack-face);
+    font-weight: 600; font-synthesis: none; font-size: 1em; line-height: 1.28; letter-spacing: 0.005em;
+    transform-origin: 0 50%;
+}
+/* asleep, her head is lower in the picture */
+#tack .tack-hello[data-mood="sleep"] .tack-bubble { margin-top: 44px; }
+/* the tail sits wholly outside the bubble, so the see-through green doesn't double up where they meet */
+#tack .tack-bubble::before { content: ''; position: absolute; left: -8px; top: 10px; width: 9px; height: 13px; background: var(--tack-bubble); clip-path: polygon(100% 0, 0 45%, 100% 100%); }
+/* a new line pops in, the way a speech bubble does in a game */
+#tack .tack-bubble.is-new { animation: tack-pop 0.22s ease-out; }
+@keyframes tack-pop { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+#tack .tack-says:empty::before { content: '\2026'; }
+/* her line stays on one line when it fits, and breaks only where she pauses when it doesn't (pieces/cozzene.js fit) */
+#tack .tack-beat { display: inline; }
+#tack .tack-bubble.is-stacked .tack-beat { display: block; }
+/* a narrow drawer (a small window, or a phone): she gets a little smaller so her line fits beside her */
+#tack .inline-drawer-content { container-type: inline-size; }
+@container (max-width: 300px) {
+    #tack .tack-hello { min-height: 84px; }
+    #tack .tack-cozzene { height: 84px; width: 84px; margin-left: -4px; }
+    #tack .tack-bubble { margin-top: 16px; padding: 5px 11px 6px; font-size: 0.95em; }
+    #tack .tack-hello[data-mood="sleep"] .tack-bubble { margin-top: 36px; }
+}
+#tack .tack-cozzene[data-mood="run"] { animation: tack-trot 0.42s ease-in-out infinite alternate; }
+#tack .tack-cozzene[data-mood="happy"], #tack .tack-cozzene[data-mood="fresh"] { animation: tack-hop 0.5s ease-out 1; }
+#tack.is-off .tack-cozzene { opacity: 0.8; }
+@keyframes tack-trot { from { transform: translateY(0); } to { transform: translateY(-3px); } }
+@keyframes tack-hop { 0% { transform: translateY(0); } 40% { transform: translateY(-6px); } 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { #tack .tack-cozzene { animation: none !important; } }
+
+/* a part */
+#tack .tack-part { border: 1px solid var(--tack-line); border-radius: 8px; background: var(--tack-soft); padding: 7px 10px; }
+#tack .tack-part-head { display: flex; align-items: center; gap: 7px; }
+#tack .tack-part-icon { flex: 0 0 18px; width: 18px; text-align: center; color: var(--tack-ok); }
+#tack .tack-part-name { cursor: pointer; font-size: 1.04em; letter-spacing: 0.01em; }
+#tack .tack-uma { font-size: 0.7em; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.4; }
+#tack .tack-chevron { margin-left: auto; cursor: pointer; opacity: 0.6; padding: 2px 4px; transition: transform 0.15s; visibility: hidden; }
+#tack .tack-part.has-more .tack-chevron { visibility: visible; }
+#tack .tack-part.is-open .tack-chevron { transform: rotate(180deg); }
+
+/* help, shown only when asked for */
+#tack .tack-help { opacity: 0.45; cursor: pointer; font-size: 0.9em; }
+#tack .tack-help:hover, #tack .tack-part.is-explained .tack-help { opacity: 1; }
+/* explanations inside a part show only with its (?) */
+#tack .tack-part:not(.is-explained) .tack-why { display: none; }
+#tack .tack-helptext { display: none; font-size: 0.88em; opacity: 0.85; line-height: 1.45; margin: 6px 0 2px; }
+#tack .tack-helptext.is-open { display: block; }
+#tack .tack-helptext p { margin: 0 0 6px; }
+
+/* what it did last turn */
+#tack .tack-status { display: flex; align-items: baseline; gap: 7px; margin: 4px 0 0; font-size: 0.88em; line-height: 1.4; }
+#tack .tack-dot { flex: 0 0 auto; width: 7px; height: 7px; margin: 0 5.5px; border-radius: 50%; background: var(--tack-line); transform: translateY(-1px); }
+#tack .tack-status[data-tone="ok"] .tack-dot { background: var(--tack-ok); }
+#tack .tack-status[data-tone="bad"] .tack-dot { background: var(--tack-bad); }
+#tack .tack-status[data-tone="warn"] .tack-dot { background: var(--tack-warn); }
+#tack .tack-status[data-tone="quiet"] .tack-status-text { opacity: 0.65; }
+
+/* what opens under a part */
+#tack .tack-details { display: none; margin: 9px 0 2px; padding: 9px 0 0; border-top: 1px solid var(--tack-line); font-size: 0.88em; line-height: 1.4; }
+#tack .tack-part.is-open .tack-details { display: block; }
+#tack .tack-label { font-size: 0.84em; text-transform: uppercase; letter-spacing: 0.07em; opacity: 0.6; margin: 12px 0 5px; display: flex; align-items: center; gap: 6px; }
+#tack .tack-label:first-child, #tack .tack-part:not(.is-explained) .tack-details > .tack-why:first-child + .tack-label { margin-top: 0; }
+#tack .tack-quiet { opacity: 0.65; margin: 0 0 6px; }
+#tack .tack-tip { opacity: 0.75; margin-top: 4px; }
+/* the lesser actions (Check again, Undo set up, Turn colors off): small outlined buttons, never underlined text */
+#tack .tack-link { cursor: pointer; white-space: nowrap; }
+#tack .tack-details .tack-link {
+    display: inline-flex; align-items: center; padding: 1px 9px; border: 1px solid var(--tack-line); border-radius: 6px;
+    line-height: 1.45; opacity: 0.8; transition: border-color 0.12s, background 0.12s, opacity 0.12s;
+}
+#tack .tack-details .tack-link:hover { opacity: 1; border-color: color-mix(in srgb, var(--tack-ok) 60%, transparent); background: var(--tack-soft); }
+#tack .tack-quiet .tack-link { opacity: 1; }
+/* they sit in one row that wraps between them, never inside one */
+#tack .tack-links { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+#tack .tack-note { border-left: 3px solid var(--tack-line); border-radius: 0 6px 6px 0; background: var(--tack-soft); padding: 5px 9px 6px; margin: 0 0 8px; }
+#tack .tack-note.is-ok { border-left-color: var(--tack-ok); }
+#tack .tack-note.is-bad { border-left-color: var(--tack-bad); }
+#tack .tack-note.is-warn { border-left-color: var(--tack-warn); }
+#tack .tack-note.is-tip { border-left-color: var(--SmartThemeQuoteColor); }
+/* Tack's buttons are smaller than SillyTavern's own, to sit in a line of text */
+#tack .tack-button { display: inline-flex; align-items: center; width: auto; min-height: 0; margin: 7px 6px 0 0; padding: 3px 11px; font-size: 0.95em; line-height: 1.35; border-radius: 6px; }
+#tack .tack-button.is-small { margin: 0 0 0 5px; padding: 0 8px; font-size: 0.95em; text-transform: none; letter-spacing: 0; vertical-align: 1px; }
+#tack .tack-actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+#tack .tack-actions .tack-button { margin: 0; padding: 3px 11px; }
+
+#tack .tack-icon-button { cursor: pointer; opacity: 0.6; padding: 2px; }
+#tack .tack-icon-button:hover { opacity: 1; }
+
+/* rows of label and field */
+#tack .tack-row { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; }
+/* the same column as Story's option names, so fields and pills start in one line down the drawer */
+#tack .tack-key { flex: 0 0 6.8em; opacity: 0.65; }
+#tack .tack-input { flex: 1 1 auto; min-width: 0; min-height: 0; height: auto; margin: 0; padding: 3px 7px; font-size: 1em; line-height: 1.35; }
+#tack .tack-person { margin: 12px 0 5px; }
+#tack .tack-chapter { margin: 0 0 12px; }
+#tack .tack-facts { width: 100%; min-height: 0; font-size: 1em; line-height: 1.4; margin: 2px 0 0; padding: 4px 7px; resize: vertical; }
+
+/* Colors: the people who have a color in this chat */
+#tack .tack-swatch { display: inline-block; font-weight: 600; margin: 0 10px 2px 0; }
+
+/* ===== Story switches (pieces/options.js): the preset's options as chips, one row per option ===== */
+#tack .tack-part.tack-hidden { display: none; }
+#tack .tack-opt { margin: 0 0 9px; }
+#tack .tack-opt:last-child { margin-bottom: 0; }
+/* the name on the left and its chips beside it, wrapping inside their own column, on every row alike */
+#tack .tack-opt-row { display: flex; align-items: flex-start; gap: 4px 8px; }
+#tack .tack-opt-name { flex: 0 0 7.16em; font-size: 0.95em; opacity: 0.75; line-height: 1.5; padding-top: 2px; letter-spacing: 0.01em; }
+/* the pills: a grid, so a row of three stays one row and four make an even two-by-two; a pill never breaks inside */
+#tack .tack-chips { display: grid; grid-template-columns: repeat(var(--cols, 3), max-content); gap: 4px; flex: 1 1 auto; min-width: 0; }
+#tack .tack-chip { cursor: pointer; user-select: none; white-space: nowrap; text-align: center; padding: 1px 9px; border: 1px solid var(--tack-line); border-radius: 999px; font-size: 0.97em; line-height: 1.5; transition: background 0.12s, border-color 0.12s; }
+#tack .tack-chip:hover { border-color: color-mix(in srgb, var(--tack-ok) 60%, transparent); }
+#tack .tack-chip.is-current { background: color-mix(in srgb, var(--tack-ok) 22%, transparent); border-color: var(--tack-ok); font-weight: 600; }
+#tack .tack-chip:focus-visible { outline: 2px solid var(--SmartThemeQuoteColor); outline-offset: 1px; }
+/* each option's sentence shows with the row's (?) help */
+#tack .tack-opt-help { opacity: 0.65; margin: 3px 0 0; }
+#tack .tack-part:not(.is-explained) .tack-opt-help { display: none; }
+#tack .tack-opt-wait { opacity: 0.65; margin: 3px 0 0; }
+#tack .tack-opt-wait:empty, #tack .tack-part:not(.is-explained) .tack-opt-wait { display: none; }
+/* too narrow for a name column (a small window, or a phone): every option's name sits above its chips */
+@container (max-width: 300px) {
+    #tack .tack-opt-row { flex-direction: column; gap: 3px; }
+    #tack .tack-opt-name { flex: none; padding-top: 0; }
+    #tack .tack-key { flex-basis: 5.4em; }
+}
+/* ===== end of Story switches ===== */

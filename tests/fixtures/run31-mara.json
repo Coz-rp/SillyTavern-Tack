@@ -1,0 +1,282 @@
+{
+ "about": "A real Gemma 4 31B chat from the 2026-12-17 run (Outrider Heavy 1.1, Mara, scripted player Alex). The sheets it saved held junk names because the side requests let the model think; they are listed here.",
+ "cast": [
+  "Alex",
+  "Mara"
+ ],
+ "junk": [
+  "Hiding",
+  "Pasted",
+  "T"
+ ],
+ "messages": [
+  {
+   "is_user": false,
+   "mes": "*Mara is on the couch with her feet on the coffee table, eating cereal out of a mixing bowl at eleven at night.* \"Before you say anything, the bowls were all dirty. Which is technically your fault.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I drop my bag by the door and look at the sink, then at her.* \"My fault? You have used every bowl we own.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*She points the spoon at you without looking away from the TV.* \"I used them in a rotation, which is a system, and you just don't respect systems.\" *A drop of milk lands on her shirt and she ignores it.* \"Also, there's a dish schedule on the fridge with your name on it for Thursday, and it's Thursday.\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"That schedule is in your handwriting and I never agreed to it.\" *I sit on the arm of the couch and steal a handful of her cereal.*"
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara pulls the bowl to her chest like you tried to take a kidney.* \"You agreed to it by not tearing it down for three weeks, which is how laws work.\" *She chews, considering you.* \"Fine, I'll make you a deal. Monopoly, right now, and the winner never does dishes again.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I laugh.* \"You flipped the board last time you lost. You're banned from Monopoly. How about I do the dishes and you clean the bathroom, which you have never done once since we moved in.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara winces and shifts her weight, the couch springs creaking under her.* \"That is a low blow and a gross exaggeration.\" *She looks at the ceiling, weighing the effort of a scrub brush against the sight of the sink.* \"I cleaned the mirror last month.\"\n\n*She slides the bowl of cereal across the coffee table toward you as a peace offering.* \"Fine. I'll do the bathroom, but I'm not touching the grout in the shower. That's a two-person job and you're the one with the better reach.\" *She leans back and kicks her feet higher on the table, her eyes narrowing.* \"Deal, or do you want to go back to arguing about the fridge laws?\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I shake my head and head for the sink.* \"One game. Not Monopoly. And if you lose, the bathroom is yours for a month.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*The sound of the faucet splashing against the porcelain echoes through the small kitchen.* \"You're on,\" *Mara calls out, her voice muffled as she rolls off the couch and hits the floor with a thud.* \"Scrabble. I've been practicing my seven-letter words and you're about to get demolished.\"\n\n*She scrambles up and marches toward the hall closet, her bare feet slapping against the hardwood.* *She reaches into the back of the shelf and pulls out the wooden box with a triumphant flourish, slamming it down on the coffee table with a loud crack.* \"Get your hands clean and get over here.\" *She begins shaking the tiles in the bag, the plastic clicking rapidly.*"
+  },
+  {
+   "is_user": true,
+   "mes": "\"Scrabble, then, and no made-up words this time.\" *I start rinsing the bowls and stack them on the rack.* \"What was it last time, 'quonk'?\""
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara freezes with a tile halfway to the board, her head snapping toward the kitchen.* \"Quonk is a perfectly valid onomatopoeia for the sound a heavy object makes when it hits mud, and you know it.\" *She drops the tile with a sharp click and starts dealing the racks.* \"Besides, the dictionary is the only law in this house during game night.\"\n\n*She leans over the table, her shoulder brushing the edge of the coffee table as she lines up the boards.* \"Hurry up. I can hear you scrubbing those bowls and it's distracting me from my mental lexicon.\" *She glances at you over her shoulder, a small, challenging smirk pulling at one corner of her mouth.* \"Unless you're stalling because you're afraid of the bathroom month.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I dry my hands on the towel and pull the box down from the top of the fridge.* \"You still owe me twenty bucks from that, by the way. How was work?\""
+  },
+  {
+   "is_user": false,
+   "mes": "\"The twenty bucks is a legacy debt, and we are currently in a statute of limitations period,\" *Mara says, her voice flat as she slides a tile rack toward you.* \"Work was a nightmare. Some guy tried to send back a burger because the bun was too toasted, and I almost told him to eat the plate.\"\n\n*She looks up, her gaze catching on the milk stain on her chest. She makes a face and wipes at it with the palm of her hand, smearing the white spot further into the fabric of her shirt.* \"I'm exhausted, I'm covered in dairy, and I'm still going to take your money.\" *She gestures to the board with a flick of her wrist.* \"Sit. Draw your tiles.\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"Wait, Denny's nephew got hired? The one who set the fryer on fire?\" *I set the board on the coffee table and shove her feet off it.*"
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara yelps as her feet hit the floor, her arms flailing for a second before she steadies herself.* \"Yes, that same pyromaniac. He tried to 'sear' the fries, which in his head means using a blowtorch on the basket.\" *She settles into the space you cleared on the couch and leans her shoulder against yours.* \"He's an idiot, but he's a fast idiot, so Denny keeps him on. Now shut up and draw your tiles before I decide the bathroom month includes you scrubbing the toilet with a toothbrush.\" *She reaches for the bag of tiles, her fingers brushing your wrist as she pushes the bag toward you.*"
+  },
+  {
+   "is_user": true,
+   "mes": "*I draw my seven tiles and groan at them.* \"These are all vowels. Did you rig the bag?\""
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara snorts and leans back, her shoulder rubbing against yours as she settles in.* \"I'm a master of the tiles, and the universe just hates you.\" *She looks at your rack with a grin that is purely predator.* \"That's just a lack of imagination. You can make a lot of things happen with a few vowels if you're brave enough.\"\n\n*She reaches for her own tiles, her movements loose and confident.* *She slides a word onto the board with a decisive snap, the letters spelling out a high-scoring jab that claims a double-word score.* \"My turn. And since you're so miserable with your hand, feel free to spend your turn staring at the wall in silence.\" *She glances at you, her expression daring you to find a way out of the mess in your rack.*"
+  },
+  {
+   "is_user": true,
+   "mes": "*I play my tiles for a measly nine points and take a swig of her soda.* \"Okay, real question. Are you actually going to talk to your brother about the lease, or are we doing this again in March?\""
+  },
+  {
+   "is_user": false,
+   "mes": "*\"I'm handling it,\" Mara says, her voice tightening as she reaches for the soda you just drank from. She takes a long swallow and sets the can down with a sharp thud on the coaster.* \"My brother is a flake, and if I push him too hard before payday, he'll just stop answering his phone entirely.\"\n\n*She shifts on the cushion, her thigh pressing against yours as she scans her tiles for a way to block your path on the board.* \"Besides, it's November. We have plenty of time to figure out if we're keeping the place or if I'm moving into a tent in the park to get away from your dish-scheduling complaints.\" *She slides a word across the board, claiming a triple-letter score with a smug look.* \"Your turn. Try to find a consonant this time.\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"I'm not trying to start a fight. I just need to know by the end of the month, because Priya asked if I want her spare room.\" *I keep my eyes on the board.*"
+  },
+  {
+   "is_user": false,
+   "mes": "*The Scrabble tiles in Mara's hand clatter together as she stiffens.* \"Priya's spare room is a closet with a window, and you're using her as a threat to get me to call my brother.\" *She turns her head, her gaze sharp and narrowed.* \"That is a cheap move, even for you.\"\n\n*She reaches over and plucks a tile from your rack, tossing it back into the bag without looking.* \"I'll have an answer for you by the thirtieth. Until then, stop trying to move out of the apartment in your head just because you're losing at a word game.\" *She leans in closer, her breath smelling faintly of the cereal milk, and plants a firm, mocking kiss on your cheek.* \"Now play your turn before I charge you rent for the space you're taking up on my couch.\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"Fine, we'll talk tomorrow.\" *I play a word across her triple score and sit back, grinning.* \"Forty-one points. Bathroom's looking pretty good on you.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara stares at the board, her mouth dropping open as she recalculates the score. She looks from the tiles to your face and then back to the triple score you just hijacked.* \"That's cheating. You used a word that isn't in the dictionary. I can feel it in my bones.\"\n\n*She lunges forward, trying to swipe the tiles off the board with one hand while keeping her weight pressed against your side.* \"I'm challenging it. Give me the book.\" *She reaches for the Scrabble dictionary on the edge of the table, her arm crossing over your chest and pinning you against the couch cushions.* \"If that word is fake, you're doing the bathroom for a year.\" *She freezes for a second, her face inches from yours, her eyes scanning your expression for a tell.*"
+  },
+  {
+   "is_user": true,
+   "mes": "*I pack up the tiles.* \"I'm going to bed. Early shift. Don't eat my leftovers, the pad thai has my name on it. Literally, I wrote it on the box in Sharpie.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara recoils as you start clearing the board, her arms dropping to her sides.* \"You can't just walk away during a challenge. That is a tactical retreat, which means you admit the word is fake.\" *She flops back against the cushions, her chest rising and falling with a huff that makes the milk stain on her shirt shift.*\n\n*She watches you move toward the hallway, her expression shifting from outrage to a lazy, hooded sort of amusement.* \"I can read Sharpie, Alex. I'm a line cook; I spend my entire life reading handwriting on greasy slips of paper.\" *She reaches for the soda can again and takes a slow, deliberate sip, her eyes tracking you.* \"I'll probably eat half of it before you even wake up.\" *She settles deeper into the couch and kicks one leg over the armrest, leaving the half-empty soda can balanced precariously on the edge of the coffee table.*"
+  },
+  {
+   "is_user": true,
+   "mes": "*The next morning I come out of my room at seven in my work clothes and open the fridge. The pad thai box is on the shelf, empty.* \"Mara!\""
+  },
+  {
+   "is_user": false,
+   "mes": "*\"I can hear you from the bedroom!\"* *Mara's voice drifts out, thick with sleep and devoid of remorse.*\n\n*A moment later, she appears in the doorway, leaning heavily against the frame. Her hair is a chaotic nest, and she is wearing an oversized t-shirt that hides where the milk stain was. She rubs one eye with the heel of her hand and looks at the empty box in your grip.* \"It was an emergency. I woke up at three with a craving that only peanut sauce could fix.\"\n\n*She wanders into the kitchen and reaches past you to grab the coffee pot, her shoulder brushing your arm.* \"Also, since you're already up and grumpy, you can start on those bathrooms. I've decided that your 'forty-one point' word was a hallucination.\" *She pours a cup of coffee and takes a sip, staring at you over the rim with a sleepy, triumphant squint.*"
+  },
+  {
+   "is_user": true,
+   "mes": "*I hold up the empty box.* \"My name was on this. What's your defense?\""
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara takes another slow sip of coffee and leans her hip against the counter, staring at the empty plastic container.* \"The defense is that your name is written in a font that looks like a suggestion, and I was hungry.\"\n\n*She reaches out and taps the side of the box with a fingernail, the sound a hollow plastic click.* \"Besides, consider it a tax for that forty-one point word. We're even now, and you still owe me the bathroom.\" *She gives you a lazy, half-lidded look, the kind she uses when she knows she's already won the argument.* \"Go to work, Alex. I'll leave the scrub brush on the counter so you don't have to go hunting for it when you get home.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I don't say it, but last night I already paid the deposit on Priya's room from my phone. I drop the box in the trash.* \"Whatever. I'm late. We'll talk tonight.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*The coffee pot gurgles and hisses in the silence that follows.* \"Tonight it is,\" *Mara says, her voice trailing off as she watches you head for the door.*\n\n*She takes a slow sip of her coffee and leans further into the counter, her eyes tracing the line of your shoulders.* \"And don't think the 'I'm late' card gets you out of the scrubbing. I'm putting a timer on the bathroom door when you get back.\" *She gives a small, lazy wave of her hand without looking up from her mug.* \"Have a mediocre day at work.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*That evening I get home around six and drop my bag by the door.* \"Hey. You're up early.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*\"I'm not early, you're just slow,\" Mara calls from the living room.*\n\n*She is sprawled across the sofa with a laptop balanced on her stomach, the screen casting a blue glow over her face. She doesn't look up as you enter, her fingers tapping a rapid, rhythmic sequence on the keyboard.* \"I've been up for hours. I actually managed to find a recipe for a vegan pad thai that doesn't taste like wet cardboard, though I'm still not apologizing for the theft.\"\n\n*She finally glances toward the door, her eyes flicking to your bag and then up to your face. She closes the laptop with a sharp snap and sits up, the movement bringing her closer to the edge of the cushions. She points a finger toward the hallway.* \"The scrub brush is exactly where I said it would be. I expect the grout to be white enough to blind a god by the time I finish my next drink.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I lean on the counter and smirk.* \"You know what, I've figured you out. You act like you don't care about anything because you're scared of getting left. You're basically a wounded little bird, and I'm the only one who sees it.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*The laptop slides off Mara's lap and hits the sofa cushions with a soft thud.* *She stays frozen for a heartbeat, her mouth slightly open, before her expression hardens into something cold and sharp.*\n\n\"A wounded little bird,\" *she repeats, the words coming out slow and low.* *She stands up and walks toward you, her bare feet silent on the floor until she stops inches from your chest, forcing you to look down at her.* \"You think you've got me mapped out because you spent two years watching me eat cereal and forget to take out the trash.\"\n\n*She reaches up and grips the front of your work shirt, her fingers bunching the fabric into a tight knot that pulls you forward.* \"You're so desperate to feel like the adult in the room that you've started inventing psych profiles to make yourself feel superior.\" *She gives the shirt a sharp tug, her eyes locked on yours.* \"Get the scrub brush, Alex, before I decide your 'insight' is worth a month of my laundry too.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I shrug.* \"Just saying. Anyway, want to order Thai? You owe me one.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*The fabric of your shirt bunches under her grip as she holds you there for a beat longer than necessary.* \"You're a piece of work, Alex,\" *she says, the coldness in her voice giving way to that familiar, sharp edge of irritation.*\n\n*She lets go of your shirt and steps back, the space between you filling with the sudden absence of the tension.* \"Fine. I'll pay for the Thai, but you're paying for the delivery fee since you're the one who thinks you're a licensed therapist.\" *She turns her back to you and reaches for her phone on the sofa, her movements jerky.* \"And I'm ordering the extra spicy noodles, just so I can watch you sweat through your 'wounded bird' epiphany.\" *She taps the screen a few times and glances over her shoulder.* \"Get the drinks ready.\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"Hey, your phone's been buzzing. Is that your brother? Let me see what he says about the lease.\" *I pick her phone up off the table and look at the screen.*"
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara lunges for the phone, her hand slapping against your wrist to knock it away.* \"Give it back!\" *She snatches the device from your grip and shoves it deep into the pocket of her oversized shirt, her breathing heavy.*\n\n*She steps back and crosses her arms, her posture rigid. The lazy, teasing mask has vanished, replaced by a look of genuine hostility.* \"Who the hell do you think you are, raiding my messages? We have a deal about the lease, and that deal involves me talking to him, not you playing spy in the living room.\" *She glares at you, her eyes hard.* \"Order the drinks, Alex. Now.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I read it twice and put the phone down.* \"So he's not paying his share until March. Were you going to tell me?\""
+  },
+  {
+   "is_user": false,
+   "mes": "*The silence in the room thickens, heavy and sudden.* *Mara stands perfectly still, her hand still clamped tight over the phone in her pocket.* *The hostility from a moment ago vanishes, replaced by a hollow, wide-eyed stare that makes her look smaller in the oversized shirt.*\n\n\"I was going to handle it,\" *she says, her voice thin and stripped of its usual bite.* *She doesn't move toward you or away, just stays rooted to the spot.* \"I just needed a few more days to figure out how to tell you without you acting exactly like this.\"\n\n*She looks down at the floor, her shoulders slumping as she avoids your eyes.* \"He's in a hole, Alex. A deep one. I thought I could cover his part of the rent for a bit and he'd get it sorted, but he's just... he's not.\" *She swallows hard and finally looks up, her expression raw.* \"I didn't want you to think I was a failure too.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*My voice comes out louder than I meant.* \"I've been covering your half of the electric since July, Mara. I'm tired. I took the room. I paid the deposit last night.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara flinches as if the words hit her physically, her back snapping straight against the air.* \"You paid the deposit?\" *She lets the phone slip from her hand, and it clatters onto the hardwood floor.* \"Since when do you just decide to leave without telling me?\"\n\n*She takes a step toward you, her hands curling into fists at her sides. The vulnerability from a moment ago hardens into an expression of betrayal, her jaw tight.* \"You've been planning this behind my back while I was trying to keep this place together. You just sat there and let me believe we were figuring this out.\" *She laughs, a short, sharp sound that holds no humor.* \"I guess the 'wounded bird' thing was just your way of checking the cage door before you flew the coop.\" *She stops a foot away from you, her chest heaving as she glares up at you.* \"When are you moving out?\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I stay where I am and wait for her to say something.*"
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara lets her arms drop, her fists unclenched. She stays in place, her gaze drifting from your eyes to the empty space on the wall where a picture used to hang.* \"I don't know,\" *she says, her voice sounding thin and exhausted.* \"Whenever you want.\"\n\n*She reaches down and picks up the phone from the floor, gripping it so hard her white fingertips press into the screen. She doesn't check the messages again.* \"I'll figure it out. I always do.\" *She turns away and walks back toward the sofa, her footsteps heavy on the wood. She sinks into the cushions and pulls her knees up to her chest, curling into a tight ball that makes her look half her actual size.* \"Just tell me when you're gone so I know when to start hating you in peace.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*I go to my room, start taking books off the shelf, then come back out for a box from the hallway closet.*"
+  },
+  {
+   "is_user": false,
+   "mes": "*\"Oh, we're just doing this now?\"* *Mara's voice is flat, but she uncurls from the sofa and stands. She follows you into the hallway, leaning against the doorframe of the closet as you reach for the box.* \"No goodbye, no 'hey, sorry I'm leaving you to drown in debt,' just a sudden need for cardboard.\"\n\n*She watches you pull the box out, her eyes tracking the movement of your arms. She reaches out and hooks a finger into the collar of your shirt, tugging you back just an inch.* \"I hope Priya's room has great lighting, because you're going to need it to see how much of a prick you're being.\" *She lets go and steps back, her expression hardening.* \"Get your stuff. I'll be in the kitchen making sure the Thai food doesn't get cold while you pack your life into a few brown boxes.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*Three days later I carry the last box to the door. Priya's waiting in the car downstairs.* \"That's everything. The couch is yours anyway.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara stands in the center of the living room, her arms crossed over her chest. She wears the same oversized shirt from the other night, though she has tucked the hem into a pair of gym shorts. She watches you hoist the last box, her expression a flat, unreadable mask that hides the tension in her jaw.*\n\n\"Right. The couch,\" *she says, her voice devoid of the usual sardonic snap.* \"I'll be sure to think of you every time I spill something on it and realize I don't have a roommate to blame for the stain.\"\n\n*She steps toward the door but stops just short of touching you, her gaze flicking to the hallway where your room now sits empty. She reaches out and gives your shoulder a single, hard shove toward the exit.* \"Go on. Priya's probably idling in the street and getting tickets.\" *She stays there, her hand lingering in the air for a second after the push, before she turns her back to you to face the quiet apartment.*"
+  },
+  {
+   "is_user": true,
+   "mes": "*I hand her my key.* \"Don't lose it, the landlord charges forty bucks.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*The metal key bites into Mara's palm as she closes her fingers over it.* \"I'll keep it as a trophy of the time I had a roommate who thought he was a psychic,\" *she says, her voice returning to a dry, familiar rasp.*\n\n*She steps back and opens the door wide, the hinge giving a small, rusty whine. She leans her weight against the frame, her shoulder blocking a good portion of the exit.* \"Give Priya my regards. Tell her she's lucky she gets the version of you that's already packed.\" *She holds the key up between two fingers, then lets it drop into her pocket with a metallic clink.* \"Close the door on your way out.\""
+  },
+  {
+   "is_user": true,
+   "mes": "*Three weeks later, at two in the morning, I slide onto a counter stool at the diner where she works. I can see her through the pass window.* \"Is the kitchen still taking orders?\""
+  },
+  {
+   "is_user": false,
+   "mes": "*A grease-stained ticket slips from the printer with a rhythmic click.* *Mara freezes, her hand hovering over a plate of hash browns, and looks through the pass window. She stares at you for a long beat, her expression flat, her eyes rimmed with the red fatigue of a double shift.*\n\n*She wipes her hands on her apron and steps out from the kitchen, the swing door echoing behind her. She stops at the edge of the counter and leans forward, her elbows resting on the laminate.* \"The kitchen is closed for anyone who doesn't have a damn good reason to be here at two in the morning.\" *She glances at your face, her gaze scanning for a sign of why you're sitting in her diner.* \"I hope you're not here to tell me you've found a flaw in my lease negotiations.\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"Who's the kid on the fryer? Is that Denny's nephew?\" *I take a menu I don't need.*"
+  },
+  {
+   "is_user": false,
+   "mes": "*\"That's him,\" Mara says, glancing back toward the kitchen where a sudden, loud hiss of steam erupts.* \"He's currently trying to convince Denny that the fire alarm is just 'too sensitive' for his cooking style.\"\n\n*She shifts her weight, her hip leaning against the counter as she looks at you. Her voice drops a notch, losing the sharp edge of the kitchen rush.* \"You're a long way from Priya's guest room.\" *She reaches out and pulls the menu back toward her, her fingers brushing yours for a second.* \"I'm guessing you didn't drive all the way here at two in the morning just to check on the status of the fryers.\" *She holds the menu against her chest and waits, her eyes searching yours for the real reason you showed up.*"
+  },
+  {
+   "is_user": true,
+   "mes": "\"Settle something for me. What was that fake word you tried to play, back before our last game? I told Priya and she doesn't believe me.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*\"Quonk,\" Mara says, the word landing flat on the counter.* *She leans in, her eyes narrowing as she catches the way you're avoiding her gaze.* \"It was quonk, and it's a perfectly legitimate sound for a heavy object hitting mud. Tell Priya she's wrong.\"\n\n*She lets the menu slide onto the laminate with a soft slap and looks at you, her expression shifting into a weary, knowing squint.* *She notices the way your shoulders are hunched, the fatigue of the late hour mirroring her own.* \"You didn't come here at two in the morning to settle a linguistic dispute, Alex.\" *She reaches for a clean rag and starts scrubbing a smudge on the counter, her movements slow and rhythmic.* \"Tell me why you're actually sitting on my stool.\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"You still owe me money, by the way. Do you even remember how much?\""
+  },
+  {
+   "is_user": false,
+   "mes": "*The rag stops mid-swipe, leaving a streak of gray soap on the laminate.* \"Twenty bucks from the Monopoly game, plus the electric from July,\" *Mara says, her voice dry as bone.* \"I remember. I just happen to be in a financial bracket where that amount is currently a theoretical concept.\"\n\n*She drops the rag and leans her chin in her palm, her gaze fixing on you with a sudden, sharp intensity.* \"Is that why you're here? To act as a debt collector at two in the morning?\" *She reaches out and flicks the edge of your sleeve, a small, habitual gesture of annoyance.* \"Because if you're looking for a payout, you've picked the wrong shift and the wrong person.\" *She lets her hand linger on the counter, her fingers drumming a slow beat against the surface.* \"Or maybe you just missed having someone around to tell you how much of a prick you are.\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"Honestly, you're the best cook in this city. I've never met anyone like you. Nobody gets me the way you do.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*Mara stops drumming her fingers and slowly pulls her hand back from the counter. She stares at you, her eyebrows climbing toward her hairline as she searches your face for the punchline.* \"What is this? Did you hit your head on a low beam in Priya's closet, or are you having a stroke?\"\n\n*She straightens up, her expression shifting from confusion to a deep, suspicious skepticism. She leans back a step, her eyes narrowing as if she's trying to spot a hidden camera.* \"You don't do 'sincere.' You do 'condescending' and 'technically correct.' This sounds like you're trying to butter me up so I'll forget about the electric bill.\"\n\n*She reaches for the rag again and gives the counter a hard, aggressive scrub, her voice regaining its sharp, sardonic edge.* \"Cut the crap, Alex. Just tell me what you actually want before I call security to remove you for being weird.\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"Please let me move back. Priya labels her eggs. I'll pay the whole electric bill, I'll do every dish, please.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*\"Labeling eggs is a legitimate lifestyle choice,\" Mara says, her voice dropping into a low, dangerous register.* *She stops scrubbing and leans both palms flat on the counter, staring at you with a look of deep suspicion.* \"And you're offering to do the dishes. All of them. For how long? A week? Until the next time you decide I'm a 'wounded bird' and you need a change of scenery?\"\n\n*She looks away toward the kitchen window, her jaw tightening as she processes the offer.* *The noise of a crashing pan echoes from the back, followed by a muffled shout from Denny, but she ignores it, her focus remaining on you.* \"You can't just slide back in because you're bored of Priya's organization.\" *She turns back, her eyes scanning your face for any sign of a joke.* \"If you move back, you're on a probationary period. No comments on my brother, no psychic readings, and you scrub the baseboards with a toothbrush.\" *She taps the counter twice with a finger.* \"Do we have a deal, or are you just having a midnight crisis?\""
+  },
+  {
+   "is_user": true,
+   "mes": "\"Okay, okay. Rematch, then. Your place, Sunday. Scrabble, loser buys pad thai.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*The smell of old fry-oil and burnt coffee clings to the air between you.* *Mara stares at you, her eyes scanning your face as if looking for a trap, then she slowly reaches out and taps her index finger against the counter in a rhythmic, agreeing beat.* \"Sunday. My place. But we're playing with the official dictionary, and any attempt to use 'onomatopoeia' as a word counts as an automatic loss.\"\n\n*She pulls the rag back over her shoulder and steps away from the counter, the swing door to the kitchen rattling as a loud crash of metal sounds from the back.* \"Now get out of here before Denny sees you and tries to hire you as a dishwasher.\" *She gives you one last, lingering look that softens the hardness of her jaw, then she turns and disappears back into the kitchen with a final, decisive snap of the door.*"
+  },
+  {
+   "is_user": true,
+   "mes": "*Sunday afternoon we're at the coffee table with the board between us. I put down my tiles without playing them.* \"My dad had a stroke on Tuesday. I don't really know what to do about it, so I came here to play Scrabble.\""
+  },
+  {
+   "is_user": false,
+   "mes": "*The dry click of a tile hitting the board echoes in the quiet room.* *Mara stays frozen, her hand halfway to her own rack, her gaze fixed on the wooden squares.* *The sardonic comment she had ready for the start of the game dies in her throat, and she slowly pulls her hand back to her lap.*\n\n\"A stroke,\" *she says, the word sounding heavy and unfamiliar.* *She looks up at you, her expression stripped of its usual armor, her brows drawing together in a look of raw, confused concern.* \"On Tuesday? And you waited until Sunday to tell me?\"\n\n*She shifts her position on the rug, leaning toward you until her shoulder brushes your arm.* *She doesn't reach for your hand, but she stays close, her presence a sudden, grounding weight in the small space between the coffee table and the sofa.* \"Is he in the hospital? Do you have a place to stay if you need to go be with him?\" *She glances at the tiles you left untouched, then back to your eyes.* \"Forget the pad thai. Tell me what the doctors said.\""
+  }
+ ]
+}
